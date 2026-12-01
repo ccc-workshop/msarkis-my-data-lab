@@ -1,0 +1,11 @@
+[1mdiff --git a/sql/views/active_licenses.sql b/sql/views/active_licenses.sql[m
+[1mindex be9b136..0288a02 100644[m
+[1m--- a/sql/views/active_licenses.sql[m
+[1m+++ b/sql/views/active_licenses.sql[m
+[36m@@ -8,4 +8,5 @@[m [mSELECT[m
+     issued_date,[m
+     expires_date[m
+ FROM stg.licenses[m
+[31m-WHERE UPPER(TRIM(status)) = 'ACTIVE';[m
+[32m+[m[32mWHERE UPPER(TRIM(status)) = 'ACTIVE'[m
+[32m+[m[32m   OR UPPER(TRIM(status)) = 'PENDING';[m
