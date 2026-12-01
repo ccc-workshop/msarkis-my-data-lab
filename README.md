@@ -124,3 +124,5 @@ python -m unittest discover -s python/tests -v    # run unittest as a module; fi
 ```
 
 Both checks also run automatically in GitHub Actions on every pull request.
+
+Maintained by msarkis.
